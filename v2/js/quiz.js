@@ -471,7 +471,7 @@
       ctx.strokeRect(48, 48, 984, 984);
 
       ctx.fillStyle = '#e4cc8e';
-      ctx.font = '500 36px Assistant, sans-serif';
+      ctx.font = '500 36px "David Libre", serif';
       ctx.textAlign = 'center';
       ctx.direction = 'rtl';
       ctx.fillText('הפנימיות של חנוכה', 540, 160);
@@ -494,7 +494,7 @@
       }
 
       ctx.fillStyle = '#f9f1e2';
-      ctx.font = '700 64px "Frank Ruhl Libre", "Noto Serif Hebrew", serif';
+      ctx.font = '700 64px "David Libre", serif';
       var hl = composed.headline || '';
       var namePart = hl;
       var lines = wrapLines(ctx, namePart, 860, 3);
@@ -502,12 +502,12 @@
       lines.forEach(function (ln) { ctx.fillText(ln, 540, y); y += 78; });
 
       ctx.fillStyle = '#e4cc8e';
-      ctx.font = '500 36px "Frank Ruhl Libre", serif';
+      ctx.font = '500 36px "David Libre", serif';
       var snippet = (composed.parts && composed.parts[0]) || '';
       wrapLines(ctx, snippet, 800, 4).forEach(function (ln) { ctx.fillText(ln, 540, y); y += 52; });
 
       ctx.fillStyle = 'rgba(243,234,220,0.65)';
-      ctx.font = '400 28px Assistant, sans-serif';
+      ctx.font = '400 28px "David Libre", serif';
       ctx.fillText('hanukkah-light.github.io', 540, 980);
       if (cb) cb(canvas);
     };

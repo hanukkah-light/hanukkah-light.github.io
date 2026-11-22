@@ -794,7 +794,7 @@
   }
   function poemsView() {
     return '<section class="nhead dark" aria-labelledby="p-title"><div class="wrap" style="padding:3rem 0 2.6rem">' +
-      '<p class="overline">מתוך החוברת</p><h1 id="p-title" tabindex="-1" style="font-family:var(--serif);font-weight:900;font-size:clamp(2.4rem,9vw,4rem);margin:0;color:#f9f1e2">שירי החוברת</h1></div></section>' +
+      '<p class="overline">מתוך החוברת</p><h1 id="p-title" tabindex="-1" style="font-family:var(--serif);font-weight:var(--heading-weight);font-size:clamp(2.4rem,9vw,4rem);margin:0;color:#f9f1e2">שירי החוברת</h1></div></section>' +
       '<section class="section paper"><div class="wrap"><div class="poems" style="margin-top:0">' +
       (C.book_songs_lyrics || []).map(function (p) { return poemHTML(p); }).join('') + '</div></div></section>';
   }

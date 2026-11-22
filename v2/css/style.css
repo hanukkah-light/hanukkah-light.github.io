@@ -1,3 +1,6 @@
+@font-face{font-family:"David Libre";src:url("../fonts/DavidLibre-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"David Libre";src:url("../fonts/DavidLibre-Medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"David Libre";src:url("../fonts/DavidLibre-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
 /* הפנימיות של חנוכה — stylesheet */
 :root{
   --motion-fast:180ms; --motion-med:280ms; --motion-ease:cubic-bezier(.22,.7,.25,1);
@@ -6,9 +9,10 @@
   --text:#2a231b; --text-2:#4a4034; --muted:#73675a;
   --gold:#c4a056; --gold-ink:#8a6320; --gold-soft:#e4cc8e;
   --flame:#ffc163; --on-dark:#f3eadc; --on-dark-2:#b8b0a2; --on-dark-3:#8a8478;
-  --display:"Frank Ruhl Libre","David Libre","Times New Roman",serif;
-  --serif:"Noto Serif Hebrew","Frank Ruhl Libre","David Libre","Times New Roman",serif;
-  --sans:"Assistant","Heebo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --display:"David Libre","Times New Roman",serif;
+  --serif:"David Libre","Times New Roman",serif;
+  --sans:"David Libre","Times New Roman",serif;
+  --heading-weight:700;
   --measure:38rem;
   --player-h:64px;
   --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0 0.1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
@@ -71,7 +75,7 @@ button{font:inherit;color:inherit}
   radial-gradient(ellipse 60% 55% at 30% 46%, rgba(255,184,90,.13), transparent 70%),
   linear-gradient(180deg,var(--ink-950) 0%,var(--ink-900) 55%,#1b1a27 100%)}
 .hero__in{display:grid;grid-template-columns:1fr;gap:1.35rem;padding:2.2rem 0 calc(var(--player-h) + 28px)}
-.hero h1,.display{font-family:var(--display);font-weight:900;font-size:clamp(2.7rem,11vw,5.2rem);line-height:1.02;margin:0;letter-spacing:-.015em;color:#f7efe0;text-wrap:balance}
+.hero h1,.display{font-family:var(--display);font-weight:var(--heading-weight);font-size:clamp(2.7rem,11vw,5.2rem);line-height:1.02;margin:0;letter-spacing:0;color:#f7efe0;text-wrap:balance}
 .hero h1 .thin{display:block;font-weight:400;font-size:.42em;letter-spacing:0;color:var(--on-dark-2);margin-bottom:.55rem;line-height:1.2}
 .hero__authors{font-family:var(--sans);color:var(--on-dark-2);font-size:.98rem;margin:1.1rem 0 0}
 .hero__ded{margin:1.6rem 0 0;padding-inline-start:1rem;border-inline-start:1px solid rgba(230,205,146,.45);font-size:1.02rem;line-height:1.6;color:var(--on-dark)}
@@ -151,7 +155,7 @@ button{font:inherit;color:inherit}
 /* ---------- sections ---------- */
 .section{padding:4.2rem 0}
 @media (min-width:900px){.section{padding:6.5rem 0}}
-.section h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,6.5vw,2.8rem);line-height:1.15;margin:0 0 1.2rem;letter-spacing:-.005em}
+.section h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,6.5vw,2.8rem);line-height:1.15;margin:0 0 1.2rem;letter-spacing:0}
 .split{display:grid;gap:.5rem}
 @media (min-width:900px){.split{grid-template-columns:15rem 1fr;gap:4rem}.split__side{padding-top:.6rem}}
 .prose p{margin:0 0 1.15em}
@@ -222,7 +226,7 @@ main{background:var(--paper)}
 .nhead__crumbs a{color:var(--on-dark-2);text-decoration:none}
 .nhead__crumbs a:hover{color:var(--on-dark)}
 .nhead__count{font-family:var(--sans);font-weight:700;color:var(--flame);font-size:.95rem;letter-spacing:.06em;margin:0}
-.nhead h1{font-family:var(--display);font-weight:900;font-size:clamp(2.25rem,9vw,4.1rem);line-height:1.06;margin:.1rem 0 .3rem;color:#f9f1e2;text-wrap:balance}
+.nhead h1{font-family:var(--display);font-weight:var(--heading-weight);font-size:clamp(2.25rem,9vw,4.1rem);line-height:1.06;margin:.1rem 0 .3rem;color:#f9f1e2;text-wrap:balance}
 .nhead__date{font-family:var(--sans);color:var(--on-dark-2);font-size:.98rem;margin:0;display:flex;flex-wrap:wrap;gap:.35rem .8rem;align-items:center}
 .nhead__date .note{color:var(--gold-soft)}
 .nhead__theme{font-size:1.28rem;line-height:1.6;color:var(--on-dark);max-width:34rem;margin:1rem 0 0;padding-inline-start:1rem;border-inline-start:2px solid var(--flame)}
@@ -278,7 +282,7 @@ main{background:var(--paper)}
 .dhead{text-align:center;padding:3.2rem 0 3rem;background:linear-gradient(180deg,var(--ink-950),#171827)}
 .dhead .portrait{margin:0 auto 1.6rem}
 .dhead__pre{font-family:var(--sans);color:var(--on-dark-2);letter-spacing:.06em;font-size:.95rem;margin:0}
-.dhead h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.1rem,9vw,3.6rem);line-height:1.15;margin:.3rem 0 .6rem;color:#f9f1e2}
+.dhead h1{font-family:var(--serif);font-weight:var(--heading-weight);font-size:clamp(2.1rem,9vw,3.6rem);line-height:1.15;margin:.3rem 0 .6rem;color:#f9f1e2}
 .dhead__sub{color:var(--on-dark-2);max-width:30rem;margin:0 auto;line-height:1.6;font-size:1.05rem}
 .will{list-style:none;margin:2rem 0 0;padding:0;counter-reset:w}
 .will li{display:grid;grid-template-columns:2.6rem 1fr;gap:.2rem 1rem;padding:1.5rem 0;border-top:1px solid var(--paper-3)}
@@ -398,7 +402,7 @@ main{background:var(--paper)}
 
 /* book reader */
 .sefer-head__in{padding:2.4rem 0 2.6rem}
-.sefer-head h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.4rem,10vw,4.2rem);line-height:1.05;margin:.1rem 0 .4rem;color:#f9f1e2}
+.sefer-head h1{font-family:var(--serif);font-weight:var(--heading-weight);font-size:clamp(2.4rem,10vw,4.2rem);line-height:1.05;margin:.1rem 0 .4rem;color:#f9f1e2}
 .sefer-head__meta{font-family:var(--sans);color:var(--on-dark-2);margin:0}
 .nactions--head{margin-top:1.4rem}
 .sefer{padding:1.2rem 0 calc(var(--player-h) + 5rem)}
@@ -434,7 +438,7 @@ main{background:var(--paper)}
 .prose{max-width:var(--measure);font-size:1.1875rem;line-height:1.8}
 .prose p{text-wrap:pretty;margin:0 0 1.15em}
 .col{max-width:var(--measure)}
-h2,h3{font-family:var(--display);text-wrap:balance;letter-spacing:-.01em}
+h2,h3{font-family:var(--display);text-wrap:balance;letter-spacing:0}
 .site-foot__book{font-family:var(--display)}
 
 /* locked (welcome) state — hide the site chrome until entry */
@@ -454,7 +458,7 @@ body.is-locked .player{visibility:hidden;pointer-events:none}
 .welcome__in{position:relative;width:min(100% - 2.5rem, 34rem);margin-inline-end:auto;margin-inline-start:max(1.25rem, calc((100% - 70rem) / 2 + 2rem));padding:16vh 0 7rem}
 .welcome__brand{display:flex;align-items:center;gap:.55rem;font-family:var(--display);font-weight:700;font-size:1.05rem;margin:0 0 2.4rem;color:var(--on-dark-2)}
 .welcome__brand .brand__flame{width:13px;height:18px;color:var(--flame)}
-.welcome h1{font-family:var(--display);font-weight:900;font-size:clamp(2.15rem,8.4vw,3.6rem);line-height:1.12;margin:0;color:#f7efe0;text-wrap:balance;letter-spacing:-.02em}
+.welcome h1{font-family:var(--display);font-weight:var(--heading-weight);font-size:clamp(2.15rem,8.4vw,3.6rem);line-height:1.12;margin:0;color:#f7efe0;text-wrap:balance;letter-spacing:0}
 .welcome__invite{font-family:var(--display);font-size:clamp(1.15rem,3.2vw,1.32rem);line-height:1.7;color:var(--on-dark);margin:1.3rem 0 0;max-width:32rem}
 .welcome .hero__opening{margin-top:2rem;padding-top:1.3rem;border-top:1px solid rgba(230,205,146,.28);max-width:none}
 .welcome__form{margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(230,205,146,.18)}
