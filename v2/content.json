@@ -331,83 +331,124 @@
     {
      "artist": "צמאה (מופע תשפ\"ג)",
      "youtube_id": "3mqtueYy56c"
+    },
+    {
+     "artist": "הרב יאיר כלב",
+     "youtube_id": "ugSfTOv8aV8"
+    },
+    {
+     "artist": "התוועדות הרבי, י\"ט כסלו תשד\"מ",
+     "youtube_id": "xDreibAKu6E"
     }
    ]
   },
   {
-   "title": "מעוז צור",
-   "artist": "יונינה",
-   "youtube_id": "kwR9pM_VRk4"
+   "title": "ניגון הכנה (חב\"ד, ניגון צ\"ג)",
+   "artist": "הרב יאיר כלב",
+   "youtube_id": "2RRtE-GHUqQ",
+   "alternates": [
+    {
+     "artist": "הרב יאיר כלב (הופעה חיה)",
+     "youtube_id": "VzGNoulbpVk"
+    }
+   ]
   },
   {
-   "title": "הנרות הללו",
+   "title": "צמאה לך נפשי (ניגון חב\"ד)",
+   "artist": "הרבי מליובאוויטש",
+   "youtube_id": "hStPjLCrmqU",
+   "alternates": [
+    {
+     "artist": "JEM, עם החסידים",
+     "youtube_id": "1pBfyJFMi-g"
+    }
+   ]
+  },
+  {
+   "title": "ניע זשוריצי כלאפצי (ניגון חב\"ד)",
    "artist": "אברהם פריד",
-   "youtube_id": "2ZU0svosdoE"
+   "youtube_id": "uyDuQDYVgGo",
+   "alternates": [
+    {
+     "artist": "מקהלת חב\"ד",
+     "youtube_id": "45CN3O-COkU"
+    }
+   ]
   },
   {
-   "title": "כדי להודות",
-   "artist": "מרדכי שפירא",
-   "youtube_id": "oHriLjXsw2Y"
+   "title": "הנרות הללו (ניגון חב\"ד)",
+   "artist": "אברהם פריד",
+   "youtube_id": "2ZU0svosdoE",
+   "alternates": [
+    {
+     "artist": "מקהלת בעלי המנגנים",
+     "youtube_id": "kP4cifNEWh8"
+    }
+   ]
   },
   {
-   "title": "תהיה אור",
-   "artist": "יונינה (עם ניל כץ)",
-   "youtube_id": "xfDoGqDkP50"
+   "title": "א דודעלע (הרב לוי יצחק מברדיטשוב)",
+   "artist": "החזן נפתלי הרשטיק",
+   "youtube_id": "b_Ha3K8EyB0"
   },
   {
-   "title": "על הניסים / רק בגלל הרוח",
-   "artist": "יונינה",
-   "youtube_id": "cxyOtDK2etQ"
+   "title": "יה אכסוף (קרלין, רבי אהרן מקרלין)",
+   "artist": "יצחק מאיר ומקהלת מלכות",
+   "youtube_id": "hpnyAJPgsx8"
+  },
+  {
+   "title": "מעין עולם הבא (ברסלב)",
+   "artist": "אברהם אבוטבול",
+   "youtube_id": "oRGQ5Ptd9_A",
+   "alternates": [
+    {
+     "artist": "אברהם אבוטבול ויוסף קרדונר",
+     "youtube_id": "nTRSShzzxZ0"
+    }
+   ]
+  },
+  {
+   "title": "אשרינו מה טוב חלקנו (ברסלב, לחן רבי נתן)",
+   "artist": "חיליק פרנק",
+   "youtube_id": "yT0uj9tfjkY"
+  },
+  {
+   "title": "אני מאמין (מודז'יץ)",
+   "artist": "צמאה (חזרות למופע תש\"פ)",
+   "youtube_id": "zIY8OF0HQ7g",
+   "alternates": [
+    {
+     "artist": "האחים גרובייס",
+     "youtube_id": "v2agkzACE2I"
+    }
+   ]
+  },
+  {
+   "title": "ניגון גור",
+   "artist": "משה דוד וייסמאנדל",
+   "youtube_id": "dzxeMD69CXI",
+   "alternates": [
+    {
+     "artist": "משה דוד וייסמאנדל ומקהלת נשמה",
+     "youtube_id": "7hNSGEbeCYM"
+    }
+   ]
+  },
+  {
+   "title": "הייליגער שבת (ויז'ניץ)",
+   "artist": "יוסף משה כהנא",
+   "youtube_id": "TEkKUsOGCbU",
+   "alternates": [
+    {
+     "artist": "יוסף משה כהנא, גוט שבת",
+     "youtube_id": "JyGzGe4NJ4c"
+    }
+   ]
   },
   {
    "title": "מזמור שיר חנוכת הבית",
    "artist": "שלום למר ויצחק מאיר הלפגוט, מקהלת מלכות",
    "youtube_id": "qd_x_yFXPU0"
-  },
-  {
-   "title": "באנו חושך לגרש",
-   "artist": "אפי בן ישראל",
-   "youtube_id": "fljmo-csj08"
-  },
-  {
-   "title": "מי ימלל גבורות ישראל",
-   "artist": "צמד זמרת הארץ",
-   "youtube_id": "eDhB06IHBcE"
-  },
-  {
-   "title": "נס גדול היה פה",
-   "artist": "מירב האוסמן",
-   "youtube_id": "9ZWfer4b0bE"
-  },
-  {
-   "title": "מעוז צור",
-   "artist": "ישי ריבו (רדיוס 100FM)",
-   "youtube_id": "9DphIOQMJSU"
-  },
-  {
-   "title": "מנורה",
-   "artist": "מוטי ויזל ומקהלת מלכות",
-   "youtube_id": "iQJAgi6NXUE"
-  },
-  {
-   "title": "אורך ימים (חנוכה)",
-   "artist": "רבי שלמה קרליבך",
-   "youtube_id": "YOCLb8EFI7g"
-  },
-  {
-   "title": "אנו נושאים לפידים",
-   "artist": "מקהלת גברים",
-   "youtube_id": "-1V3SUGkYoc"
-  },
-  {
-   "title": "סביבון סוב סוב סוב",
-   "artist": "דליה עמיהוד",
-   "youtube_id": "1cB4HtK5JYE"
-  },
-  {
-   "title": "Chanukah (Shake It Off)",
-   "artist": "Six13",
-   "youtube_id": "NoHp2Rq8sMI"
   }
  ],
  "book_songs_lyrics": [
