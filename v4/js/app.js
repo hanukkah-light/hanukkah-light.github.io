@@ -384,7 +384,7 @@
     if (el) { el.hidden = true; el.innerHTML = ''; }
     if (siteStarted) { route(); return; }
     siteStarted = true;
-    var foot = $('#siteFoot'); foot.innerHTML = footerHTML(); foot.hidden = false;
+    var foot = $('#siteFoot'); foot.innerHTML = footerHTML(); foot.hidden = false; initVisitCount();
     buildPlaylist();
     syncBooksNav();
     window.addEventListener('hashchange', route);
@@ -913,12 +913,76 @@
       (C.book_songs_lyrics || []).map(function (p) { return poemHTML(p); }).join('') + '</div></div></section>';
   }
 
+
+
+  var VISIT_API = 'https://abacus.jasoncameron.dev';
+  var VISIT_NS = 'hanukkah-light';
+  var VISIT_KEY = (location.hostname === 'hanukkah-light.github.io') ? 'site-visits' : 'site-visits-dev';
+  var VISIT_SESSION = 'hanukkah-visits-counted';
+  var STATS_TOKEN = 'zyP2D6rpRoSFH6qGvppXm78e';
+  var STATS_LS = 'hanukkah-stats-view';
+  var visitTotal = null;
+
+  function formatVisit(n) {
+    try { return Number(n).toLocaleString('he-IL'); } catch (e) { return String(n); }
+  }
+  function statsViewEnabled() {
+    try {
+      var q = new URLSearchParams(location.search);
+      var s = q.get('stats');
+      if (s === 'off' || s === '0') {
+        localStorage.removeItem(STATS_LS);
+        return false;
+      }
+      if (s && s === STATS_TOKEN) {
+        localStorage.setItem(STATS_LS, '1');
+        return true;
+      }
+      return localStorage.getItem(STATS_LS) === '1';
+    } catch (e) { return false; }
+  }
+  function paintVisitCount(n) {
+    var el = document.getElementById('visitCount');
+    if (!el || n == null || isNaN(Number(n))) return;
+    if (!statsViewEnabled()) {
+      el.hidden = true;
+      el.textContent = '';
+      return;
+    }
+    el.textContent = 'נכנסו לאתר: ' + formatVisit(n);
+    el.hidden = false;
+  }
+  var visitFetch = null;
+  function initVisitCount() {
+    if (visitTotal != null) { paintVisitCount(visitTotal); return; }
+    if (visitFetch) return visitFetch;
+    var counted = false;
+    try { counted = sessionStorage.getItem(VISIT_SESSION) === '1'; } catch (e) {}
+    var url = VISIT_API + (counted ? '/get/' : '/hit/') + VISIT_NS + '/' + VISIT_KEY;
+    visitFetch = fetch(url, { method: 'GET', cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw 0;
+      return r.json();
+    }).then(function (data) {
+      var n = data && data.value;
+      if (typeof n !== 'number') throw 0;
+      visitTotal = n;
+      if (!counted) {
+        try { sessionStorage.setItem(VISIT_SESSION, '1'); } catch (e) {}
+      }
+      paintVisitCount(n);
+    }).catch(function () {
+      visitFetch = null; /* allow a later retry; hide quietly if the service is down */
+    });
+    return visitFetch;
+  }
+
   function footerHTML() {
     var cr = C.credits || {};
     var col = cr.college;
     return '<div class="wrap"><div><p class="site-foot__book">' + esc(cr.book || 'הפנימיות של חנוכה') + '</p>' +
       '<p>' + esc(cr.line || '') + '</p>' +
-      '<p>' + esc((C.dedication && C.dedication.title) || '') + ' ' + esc(stripIdf(C.dedication && C.dedication.idf_fallen) ? '· ' + stripIdf(C.dedication.idf_fallen) : '') + '</p></div>' +
+      '<p>' + esc((C.dedication && C.dedication.title) || '') + ' ' + esc(stripIdf(C.dedication && C.dedication.idf_fallen) ? '· ' + stripIdf(C.dedication.idf_fallen) : '') + '</p>' +
+      '<p class="site-foot__visits" id="visitCount" hidden></p></div>' +
       (col ? '<div class="site-foot__fine"><p>' + esc(col.name) + (col.phone ? ' · <a href="tel:' + esc(col.phone) + '">' + esc(col.phone.replace(/^(\d{3})(\d{7})$/, '$1-$2')) + '</a>' : '') +
         (col.url ? ' · <a href="' + esc(col.url) + '" target="_blank" rel="noopener">' + esc(col.url.replace(/^https?:\/\/(www\.)?/, '')) + '</a>' : '') + '</p></div>' : '') +
       '</div>';
@@ -1108,6 +1172,7 @@
     T = timeState();
     $('#loading').remove();
     trackVisit();
+    initVisitCount();
     syncBooksNav();
     enterSite();
   }

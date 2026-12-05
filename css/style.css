@@ -667,3 +667,6 @@ body.is-locked .player{visibility:hidden;pointer-events:none}
 
 /* player polish */
 .bar{backdrop-filter:blur(10px) saturate(1.1)}
+
+.site-foot__visits{margin:.85rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--on-dark-3);letter-spacing:.02em}
+.site-foot__visits[hidden]{display:none!important}

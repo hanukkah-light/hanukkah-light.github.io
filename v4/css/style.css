@@ -711,3 +711,6 @@ body.is-locked .player{visibility:hidden;pointer-events:none}
 .signup__thanks p:last-child{margin-bottom:0}
 .req{color:var(--gold-ink)}
 .opt{font-weight:400;color:var(--muted)}
+
+.site-foot__visits{margin:.85rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--on-dark-3);letter-spacing:.02em}
+.site-foot__visits[hidden]{display:none!important}
